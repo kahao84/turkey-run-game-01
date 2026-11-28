@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — A Thanksgiving Escape</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2f160f;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    max-width: 96vw;
+    max-height: 88vh;
+    background: #ff9a3d;
+    border-radius: 8px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+  }
+  #foot {
+    color: #e8c88a;
+    font-size: 13px;
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot">GOBBLE DASH · a Thanksgiving escape · SPACE jump · ↓ hide · SHIFT dash · P pause · M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
